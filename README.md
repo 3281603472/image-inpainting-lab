@@ -1,4 +1,4 @@
-# Image Inpainting Lab Minimal
+# Image Inpainting Lab
 
 Methods:
 1. U-Net
