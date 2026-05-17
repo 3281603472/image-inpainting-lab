@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# VS Code
+.vscode/
+
+# Data
+data/raw/
+data/processed/
+data/**/*.zip
+data/**/*.tar
+data/**/*.tar.gz
+
+# Model checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Outputs
+outputs/
+runs/
+logs/
+wandb/
+
+# Stable Diffusion / HuggingFace cache
+.cache/
+huggingface/
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large media
+*.mp4
+*.avi
+*.mov
+
+assets/comparison_whole.png
+assets/zoom_01.png
+assets/zoom_02.png
+assets/zoom_03.png
+assets/zoom_04.png
